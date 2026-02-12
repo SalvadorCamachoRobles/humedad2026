@@ -1,0 +1,56 @@
+.fuente{
+    color: rgb(16, 154, 154);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.fondo{
+    background-color: azure;
+}
+
+.caja1{
+    border-color: blue;
+    border-radius: 20px;
+    border-style: double;
+  /*  margin: 5px; */
+     margin: 20px; 
+    padding: 20px;
+}
+
+/*Reglas finales*/
+.texto{
+   color: blue;
+   font-weight: 300;
+  /* font-size: 30px; */
+   border-style: solid;
+   border-color: aqua;
+   padding-top: 20px;
+   padding-left: 50px;
+   padding-bottom: 10px;
+}
+.texto2{
+    margin-top: 100px;
+    border-style: solid;
+}
+
+.fondo-verde{
+    float: left;
+    width: 50%;
+    background-color: darkslategray;
+    color: floralwhite;
+}
+
+.centrado{
+    text-align: center;
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+}
+
+.fondo-dot{
+    height: 50px;
+    width: 50px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+}
